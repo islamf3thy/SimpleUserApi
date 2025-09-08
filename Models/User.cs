@@ -1,0 +1,9 @@
+namespace SimpleUserApi.Models
+{
+    public class User
+    {
+        public int Id { get; set; }  // Auto Increment (في ذاكرة مؤقتة)
+        public string Name { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
+    }
+}
